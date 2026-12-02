@@ -5,7 +5,7 @@
     "name": "keleha"
   },
   "category": "玩法",
-  "changelog": "修正兼容版本声明为 261130.2；无代码改动。",
+  "changelog": "使用了跳跃引擎MOD切换星系 导致雇佣小队跟随跃迁半天看不见的问题",
   "conflicts": [],
   "delisted": false,
   "description": "【衍生维护版：基于 xuenaimiao 的 evejs-faction-sim v0.5.2（原清单署名：指挥官）修改维护，非原作者发布；原作者声明见 NOTICE.md，继续适用】【仅限本机／内网使用，禁止用于公开或收费服务器】【整合版：一个 mod 装齐】NPC 势力模拟，把以前要分开装的几个合成了一个：势力模拟本体（像玩家一样的 NPC 势力：独立推演线程按事件推进势力数据 faction.sqlite，为每个势力建机器人账号、角色、公司和联盟，本机面板 127.0.0.1:26410，聊天命令 /faction） + 舰队模板（原 evejs-npc-fleet：整队生成 / 阵型 / 整队跃迁，/npcfleet） + 性能修复（原 evejs-perf-fix：空间帧循环 / 锁定扫描 / NPC 存储） + 舰长室 PoC（原 evejs-captains-quarters，/cq）。只装这一个就够了，不用再单独装那三个；如果你以前单独装过它们并且还启用着，整合版里自带的那份自动不加载，用你单独装的，不会冲突。只在内存中打补丁，不改任何文件；分项开关 EVEJS_MOD_FACTIONSIM=0、EVEJS_MOD_NPCFLEET=0、EVEJS_MOD_PERFFIX=0、EVEJS_MOD_CQ=0。首次启动数据库为空时自动按「开放宇宙」剧本开局，面板有「入门」页。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork/releases/download/v1.0.2/evejs-faction-sim-fork-1.0.2.zip"
+      "url": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork/releases/download/v1.0.3/evejs-faction-sim-fork-1.0.3.zip"
     }
   ],
   "evejsVersions": [
@@ -49,8 +49,8 @@
   ],
   "repo": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork",
   "requiresRestart": true,
-  "sha256": "b0e7c39686f3ac1df97f5eaab732f01c04edaf21b81ad9dd0624eece04f8be64",
-  "sizeBytes": 13891777,
+  "sha256": "d9033e6d386ba1aa3143639c8bcc53358c7fac6b1d89ee225e4ca41841b50ece",
+  "sizeBytes": 13892066,
   "tags": [
     "NPC",
     "势力",
@@ -58,5 +58,5 @@
     "舰队",
     "性能"
   ],
-  "version": "1.0.2"
+  "version": "1.0.3"
 }
