@@ -1,0 +1,63 @@
+{
+  "author": {
+    "id": "au-mwyf56y500b6",
+    "keyId": "44d5bd0a6a46",
+    "name": "keleha"
+  },
+  "category": "玩法",
+  "changelog": "",
+  "conflicts": [],
+  "delisted": false,
+  "description": "【衍生维护版：基于 xuenaimiao 的 evejs-faction-sim v0.5.2（原清单署名：指挥官）修改维护，非原作者发布；原作者声明见 NOTICE.md，继续适用】【仅限本机／内网使用，禁止用于公开或收费服务器】【整合版：一个 mod 装齐】NPC 势力模拟，把以前要分开装的几个合成了一个：势力模拟本体（像玩家一样的 NPC 势力：独立推演线程按事件推进势力数据 faction.sqlite，为每个势力建机器人账号、角色、公司和联盟，本机面板 127.0.0.1:26410，聊天命令 /faction） + 舰队模板（原 evejs-npc-fleet：整队生成 / 阵型 / 整队跃迁，/npcfleet） + 性能修复（原 evejs-perf-fix：空间帧循环 / 锁定扫描 / NPC 存储） + 舰长室 PoC（原 evejs-captains-quarters，/cq）。只装这一个就够了，不用再单独装那三个；如果你以前单独装过它们并且还启用着，整合版里自带的那份自动不加载，用你单独装的，不会冲突。只在内存中打补丁，不改任何文件；分项开关 EVEJS_MOD_FACTIONSIM=0、EVEJS_MOD_NPCFLEET=0、EVEJS_MOD_PERFFIX=0、EVEJS_MOD_CQ=0。首次启动数据库为空时自动按「开放宇宙」剧本开局，面板有「入门」页。",
+  "displayName": "NPC 势力模拟·整合版（衍生维护版）",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork/releases/download/v1.0.0/evejs-faction-sim-fork-1.0.0.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261018.1",
+    "261028.1"
+  ],
+  "featured": false,
+  "highlights": [
+    "骨架（P1）。",
+    "舰队实体化、跳门、停靠、敌我（P2）。",
+    "采矿、库存、精炼制造、物流（P3），以及小、中、大三档采矿队。",
+    "领地、建筑、基地与补给（P4），包括游戏里的真实 Upwell 建筑、多级制造和货舰队。",
+    "军事（P5）：巡逻、侦察与情报、对玩家的敌意、打击队、离屏交战、旗舰保护伞，以及有玩家时的在场战斗。",
+    "高安法则（统合部）与自杀式强爆，开局剧本（吉他三方），\"像玩家一样显示\"的驾驶员。",
+    "导演在氏族地板没满时，可以在离现有领地不到 6 跳的无主星系立足，只要那里有空间站和小行星带；已经有主的星系、别人在用的空间站仍然拒绝。势力不能获得和自己现有领地不相连的星系。",
+    "和平且没有超过行政容量时，一天的人口维持费不超过这些定居点当天的税；超过容量仍按原维持费。",
+    "自动会战可以投入库存里的一艘主力舰（无畏、航母、力辅），不借出正在值守的家园保护伞。攻方打赢且战场上有建筑或家园时，结果记成拿下建筑或打破家园。",
+    "没有价格的购买先看仓库，再换成同族有价格的型号（先 T2 再 T1），不换成别的武器。",
+    "交战中的舰队上限是和平上限的 1.5 倍。面板总览的“世界近况”显示导演配额和为什么还不能出生、两种舰队上限、税收对维持、旗舰订单进度、当前阶段，以及危机或大可汗。",
+    "快进一个晚期小时时，规划、补给检查和采购检查各做一页，临时库用较大的缓存。从 `tools/expansion-sim.js --from <快照目录>` 可以接着一份快照跑，不会写回 `_local/faction-sim`。"
+  ],
+  "history": [],
+  "id": "evejs-faction-sim-fork",
+  "publishedAt": "2026-12-02",
+  "readme": [
+    "> **使用声明：仅限本机／内网使用，禁止用于公开或收费服务器。** 本模组不接受公网地址的连接；作者不同意、也不支持把它用于对外开放或收费的服务器。全文见 [NOTICE.md](NOTICE.md)。",
+    "> **只装 `evejs-faction-sim-fork` 这一个 mod。** 舰队模板（原 `evejs-npc-fleet`，势力的舰船靠它整队生成、摆阵型、整队跃迁）、性能修复（原 `evejs-perf-fix`）和舰长室 PoC（原 `evejs-captains-quarters`）都在它的 `parts/` 里，加载时按这个顺序一起装上（`lib/bundle.js`）。\n> 以前单独装过那三个、现在还启用着的：自带的那份不加载，用单独装的，不会冲突；想改用自带的，把单独装的卸载或停用，重启。分项开关：`EVEJS_MOD_FACTIONSIM=0`、`EVEJS_MOD_NPCFLEET=0`、`EVEJS_MOD_PERFFIX=0`、`EVEJS_MOD_CQ=0`。",
+    "像玩家一样的 NPC 势力：每个势力有自己的机器人账号、角色、公司和联盟，由一个独立的推演线程按事件推进。已有：",
+    "设计和进度见 `docs/npc-faction-plan.html`、`docs/npc-faction-dev-plan.html`。",
+    "2026-10-04 的推演补充（游戏内画面没有自动验收，LLM 顾问没有接模型）：",
+    "只在服务端内存中打补丁，不改任何文件：",
+    "挂钩启动时自检，结果（以及推演线程的启动、重启、初始化）写进 `server/logs/evejs-mods.log`；挂不上时服务器照常启动。推演线程崩溃不会影响服务器，1 秒后自动重启（接着再崩依次等 2、5、10、30 秒；10 分钟内崩溃超过 5 次就不再重启，用 `/faction restart` 手动重启）。"
+  ],
+  "repo": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork",
+  "requiresRestart": true,
+  "sha256": "3873fcb63294ecea05e8b908492966183f655fc55abee804f9c482c55616733c",
+  "sizeBytes": 13891671,
+  "tags": [
+    "NPC",
+    "势力",
+    "模拟",
+    "舰队",
+    "性能"
+  ],
+  "version": "1.0.0"
+}
