@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork/releases/download/v1.1.0/evejs-faction-sim-fork-1.1.0.zip"
+      "url": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork/releases/download/v1.1.1/evejs-faction-sim-fork-1.1.1.zip"
     }
   ],
   "evejsVersions": [
@@ -37,7 +37,7 @@
   ],
   "history": [],
   "id": "evejs-faction-sim-fork",
-  "publishedAt": "2026-12-09",
+  "publishedAt": "2026-12-10",
   "readme": [
     "> **使用声明：仅限本机／内网使用，禁止用于公开或收费服务器。** 本模组不接受公网地址的连接；作者不同意、也不支持把它用于对外开放或收费的服务器。全文见 [NOTICE.md](NOTICE.md)。",
     "像玩家一样的 NPC 势力：为每个势力建机器人账号、角色、公司和联盟，本机面板 127.0.0.1:26410，聊天命令 /faction） \nNPC舰队，生涯配装里面选择你空间站多余的舰船，雇佣里点雇佣，雇佣的船你给配了什么装备就使用什么装备，驾驶员按满级技能算，雇佣船被打爆需要重新买。",
@@ -45,8 +45,8 @@
   ],
   "repo": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork",
   "requiresRestart": true,
-  "sha256": "a17106ae6d9b99999e03a4b40a8d5768445f6b5c6113301df7ad4438b8c691d9",
-  "sizeBytes": 14084017,
+  "sha256": "e149a4d7c180f71e2f0bc549c61684773f584639bd322d881d2933759f7ed545",
+  "sizeBytes": 14114908,
   "tags": [
     "NPC",
     "势力",
@@ -54,5 +54,5 @@
     "舰队",
     "性能"
   ],
-  "version": "1.1.0"
+  "version": "1.1.1"
 }
